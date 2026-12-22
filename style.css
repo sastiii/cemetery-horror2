@@ -1,0 +1,105 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #07080c;
+  color: #d8d4cc;
+  font-family: Georgia, "Times New Roman", serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.game-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.canvas-container {
+  position: relative;
+  width: 900px;
+  height: 500px;
+  border: 2px solid #2b262c;
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.9), 0 0 18px rgba(110, 20, 20, 0.25);
+  background-color: #0b0d13;
+}
+
+#gameCanvas {
+  display: block;
+  width: 900px;
+  height: 500px;
+  background-color: #0b0d13;
+}
+
+.overlay-screen {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at center, rgba(20, 22, 30, 0.78) 0%, rgba(5, 6, 10, 0.95) 100%);
+  z-index: 10;
+}
+
+.overlay-screen.hidden {
+  display: none;
+}
+
+.title-content {
+  text-align: center;
+  padding: 32px 40px;
+}
+
+.subtitle {
+  font-size: 0.85rem;
+  letter-spacing: 0.35em;
+  color: #7c757d;
+  margin-bottom: 10px;
+}
+
+.game-title {
+  font-size: 3.4rem;
+  font-weight: normal;
+  letter-spacing: 0.14em;
+  text-transform: lowercase;
+  color: #e6dfd5;
+  text-shadow: 0 0 18px rgba(155, 30, 30, 0.55), 0 4px 12px rgba(0, 0, 0, 0.9);
+  margin-bottom: 14px;
+}
+
+.tagline {
+  font-size: 1rem;
+  font-style: italic;
+  color: #9e979c;
+  margin-bottom: 34px;
+}
+
+.start-btn {
+  padding: 12px 34px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.05rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #e6dfd5;
+  background-color: #241418;
+  border: 1px solid #6b2b32;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.start-btn:hover {
+  background-color: #3a1b22;
+  border-color: #a13d48;
+  box-shadow: 0 0 16px rgba(161, 61, 72, 0.45);
+}
+
+.start-btn:active {
+  transform: translateY(1px);
+}
